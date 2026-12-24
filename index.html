@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Bandung Oto Butik — Mode Pratinjau</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Geologica:wght@400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    :root { --paper: #ffffff; --ink: #0a0a0a; --muted: #525252; --line: #e5e5e5; --accent: #2563eb; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: "Geologica", system-ui, sans-serif; background: var(--paper); color: var(--ink); line-height: 1.5; }
+    main { max-width: 960px; margin: 0 auto; padding: 56px 20px 64px; }
+    .badge { display: inline-block; font-size: 12px; font-weight: 500; color: var(--accent); border: 1px solid var(--accent); border-radius: 999px; padding: 3px 10px; }
+    h1 { font-size: clamp(28px, 5vw, 42px); font-weight: 600; letter-spacing: -0.02em; margin: 16px 0 12px; }
+    .lead { color: var(--muted); max-width: 640px; margin: 0 0 36px; font-size: 15px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 16px; }
+    .card { display: flex; flex-direction: column; gap: 10px; padding: 20px; border: 1px solid var(--line); border-radius: 4px; color: inherit; text-decoration: none; background: var(--paper); }
+    .card:hover, .card:focus-visible { border-color: var(--ink); outline: none; }
+    .tag { font-size: 12px; color: var(--muted); }
+    .card h2 { font-size: 18px; font-weight: 600; margin: 0; }
+    .card p { font-size: 14px; color: var(--muted); margin: 0; flex: 1; }
+    .cta { font-size: 14px; font-weight: 500; color: var(--accent); }
+    footer { margin-top: 40px; padding-top: 16px; border-top: 1px solid var(--line); font-size: 13px; color: var(--muted); }
+  </style>
+</head>
+<body>
+  <main>
+    <span class="badge">Mode Pratinjau Statis · GitHub Pages</span>
+    <h1>Bandung Oto Butik</h1>
+    <p class="lead">Pratinjau terbuka untuk peninjauan tim. Seluruh katalog, mekanik, dan transaksi memakai data contoh <code>[SYNTHETIC]</code> tanpa database aktif; harga unit tetap disembunyikan (Q-30).</p>
+    <section class="grid" aria-label="Daftar aplikasi pratinjau">
+      <a class="card" href="./showroom/">
+        <span class="tag">Publik · Katalog &amp; Galeri</span>
+        <h2>Website Showroom</h2>
+        <p>Beranda video, profil galeri Tamblong &amp; PIK 2, dan katalog mobil interaktif dengan pencarian &amp; filter lokasi.</p>
+        <span class="cta">Buka showroom →</span>
+      </a>
+      <a class="card" href="./bengkel/">
+        <span class="tag">Publik · Layanan Servis</span>
+        <h2>Website Bengkel</h2>
+        <p>7 kategori layanan, alur servis, jadwal &amp; pilihan mekanik (form mode pratinjau, layanan nyata lewat WhatsApp).</p>
+        <span class="cta">Buka bengkel →</span>
+      </a>
+      <a class="card" href="./portal-demo/dasbor/">
+        <span class="tag">Arsip UI · Simulasi Browser</span>
+        <h2>Demo Portal Internal</h2>
+        <p>19 layar &amp; 21 formulir prototipe operasional Showroom dan Bengkel (tanpa server/database).</p>
+        <span class="cta">Buka demo portal →</span>
+      </a>
+    </section>
+    <footer>Bukan lingkungan produksi: perubahan di browser tidak tersimpan ke server dan tidak memuat data modal, JOIN, maupun data pelanggan asli.</footer>
+  </main>
+</body>
+</html>
