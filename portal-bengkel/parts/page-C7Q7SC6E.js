@@ -1,1 +1,0 @@
-import{a as r}from"./chunk-3A7XBIGB.js";import"./chunk-UPL5UUVP.js";import"./chunk-BHW2VJKZ.js";import"./chunk-D6P3SSPZ.js";import"./chunk-CC2SL6SU.js";import"./chunk-P77JTFNU.js";import{b as n}from"./chunk-QF6GJJEU.js";import{b as a,g as o}from"./chunk-HPQ5C4FM.js";o();var t=a(n());function e(){return(0,t.jsx)(r,{portal:"bengkel",initial:"Dashboard"})}export{e as default};

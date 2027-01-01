@@ -1,1 +1,0 @@
-import{a}from"./chunk-3A7XBIGB.js";import"./chunk-UPL5UUVP.js";import"./chunk-BHW2VJKZ.js";import"./chunk-D6P3SSPZ.js";import"./chunk-CC2SL6SU.js";import"./chunk-P77JTFNU.js";import{b as o}from"./chunk-QF6GJJEU.js";import{b as i,g as n}from"./chunk-HPQ5C4FM.js";n();var e=i(o());function l(){return(0,e.jsx)(a,{portal:"bengkel",initial:"Rekonsiliasi"})}export{l as default};
