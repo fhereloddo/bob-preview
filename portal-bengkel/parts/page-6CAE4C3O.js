@@ -1,1 +1,0 @@
-import{a}from"./chunk-7UCYICI5.js";import"./chunk-KXX2JHPF.js";import"./chunk-D6P3SSPZ.js";import"./chunk-CC2SL6SU.js";import"./chunk-P77JTFNU.js";import{b as e}from"./chunk-QF6GJJEU.js";import{b as o,g as t}from"./chunk-HPQ5C4FM.js";t();var n=o(e()),f="force-dynamic";function r(){return(0,n.jsx)(a,{portal:"bengkel",mode:"aktivitas"})}export{r as default,f as dynamic};
