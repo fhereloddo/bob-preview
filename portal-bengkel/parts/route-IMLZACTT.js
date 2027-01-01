@@ -1,1 +1,0 @@
-import{a,b}from"./chunk-XIMPMX6W.js";import"./chunk-6RXEITEE.js";import"./chunk-4WSNSBRE.js";import"./chunk-S5BILG2M.js";import"./chunk-P77JTFNU.js";import"./chunk-QF6GJJEU.js";import"./chunk-HPQ5C4FM.js";export{a as GET,b as POST};

@@ -1,1 +1,0 @@
-import{r}from"./chunk-S5BILG2M.js";import{f as e}from"./chunk-P77JTFNU.js";import"./chunk-QF6GJJEU.js";import{g as o}from"./chunk-HPQ5C4FM.js";o();async function t(){await r()||e("/login"),e("/dasbor")}export{t as default};

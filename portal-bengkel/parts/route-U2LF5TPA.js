@@ -1,1 +1,0 @@
-import{b as t}from"./chunk-PTJ27JTS.js";import"./chunk-S5BILG2M.js";import{c as s}from"./chunk-P77JTFNU.js";import"./chunk-QF6GJJEU.js";import{g as r}from"./chunk-HPQ5C4FM.js";r();async function c(a){let e=await t(new URL(a.url).searchParams.get("alerts")==="1");return e.ok?s.json(e.data):e.response}export{c as GET};

@@ -1,1 +1,0 @@
-import{a as e}from"./chunk-GNPUSZAJ.js";import"./chunk-6RXEITEE.js";import"./chunk-4WSNSBRE.js";import"./chunk-S5BILG2M.js";import"./chunk-P77JTFNU.js";import"./chunk-QF6GJJEU.js";import{g as r}from"./chunk-HPQ5C4FM.js";r();async function n(i,a){return e(i,Number((await a.params).id),!1)}export{n as POST};
