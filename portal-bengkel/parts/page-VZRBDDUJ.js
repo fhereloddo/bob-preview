@@ -1,0 +1,1 @@
+import{a as r}from"./chunk-QEOFTBG2.js";import"./chunk-NYYM6LP6.js";import"./chunk-3SAEA77C.js";import"./chunk-CC2SL6SU.js";import"./chunk-P77JTFNU.js";import{b as n}from"./chunk-QF6GJJEU.js";import{b as o,g as e}from"./chunk-HPQ5C4FM.js";e();var a=o(n()),i="force-dynamic";function t(){return(0,a.jsx)(r,{portal:"bengkel",mode:"laporan"})}export{t as default,i as dynamic};

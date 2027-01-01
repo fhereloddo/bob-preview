@@ -1,0 +1,1 @@
+import{a as r}from"./chunk-QEOFTBG2.js";import"./chunk-NYYM6LP6.js";import"./chunk-3SAEA77C.js";import"./chunk-CC2SL6SU.js";import"./chunk-P77JTFNU.js";import{b as e}from"./chunk-QF6GJJEU.js";import{b as n,g as o}from"./chunk-HPQ5C4FM.js";o();var t=n(e()),i="force-dynamic";function a(){return(0,t.jsx)(r,{portal:"bengkel",mode:"kunjungan"})}export{a as default,i as dynamic};

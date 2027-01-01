@@ -1,1 +1,0 @@
-import{a as t}from"./chunk-SI3X6ILS.js";import"./chunk-3MMBWHQN.js";import"./chunk-RJYIBKZZ.js";import"./chunk-ZNUY6HSV.js";import"./chunk-S4W2LV5T.js";import{b as e}from"./chunk-KGWVDORB.js";import{b as o,g as r}from"./chunk-HPQ5C4FM.js";r();var n=o(e()),f="force-dynamic";function a(){return(0,n.jsx)(t,{portal:"showroom",mode:"persetujuan"})}export{a as default,f as dynamic};
