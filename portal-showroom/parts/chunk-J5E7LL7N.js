@@ -1,0 +1,2 @@
+import{g as r}from"./chunk-HPQ5C4FM.js";r();function l(e){return[e.cek_stnk,e.cek_bpkb,e.cek_kunci_cadangan].every(n=>typeof n=="boolean")}function s(e){return e?.toUpperCase().replace(/[\s-]+/g,"")||null}function u(e,n,a=0){if(!n)return!1;let o=e.prepare(`SELECT nomor_rangka FROM vehicle_stocks
+    WHERE id <> ? AND status IN ('tersedia','booking') AND nomor_rangka IS NOT NULL`).iterate(a);for(let t of o)if(s(t.nomor_rangka)===n)return!0;return!1}export{l as a,s as b,u as c};

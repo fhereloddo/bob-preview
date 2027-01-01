@@ -1,0 +1,2 @@
+import{g as s}from"./chunk-HPQ5C4FM.js";s();function u(e,i,t){return e==="tersedia"&&!i&&!!t.trim()}function l(e,i,t){e.prepare(`INSERT INTO waitlist_history(waitlist_id,pelaku_id,aksi,alasan)
+ SELECT id,?,'selesai','Keluar stok' FROM vehicle_waitlist WHERE vehicle_stock_id=? AND status IN ('menunggu','dihubungi')`).run(t,i),e.prepare("UPDATE vehicle_waitlist SET status='selesai' WHERE vehicle_stock_id=? AND status IN ('menunggu','dihubungi')").run(i)}export{u as a,l as b};

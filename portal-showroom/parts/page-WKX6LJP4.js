@@ -1,0 +1,1 @@
+import{a as t}from"./chunk-K5BLZZV3.js";import"./chunk-LEHVRBKO.js";import"./chunk-5C672C22.js";import"./chunk-7HEQZFTL.js";import"./chunk-ZNUY6HSV.js";import"./chunk-S4W2LV5T.js";import{b as r}from"./chunk-KGWVDORB.js";import{b as o,g as a}from"./chunk-HPQ5C4FM.js";a();var i=o(r());function n(){return(0,i.jsx)(t,{portal:"showroom",initial:"Dashboard"})}export{n as default};

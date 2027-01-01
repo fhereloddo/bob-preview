@@ -1,0 +1,1 @@
+"use client";import{a as p,b as t}from"./chunk-QF6GJJEU.js";import{b as o,f as e,g as a}from"./chunk-HPQ5C4FM.js";a();var n=o(p()),c=o(t());function r(){return(0,n.useEffect)(()=>{e.replace("/portal-showroom/stok")},[]),(0,c.jsx)("p",{children:"Membuka data kendaraan\u2026"})}export{r as default};

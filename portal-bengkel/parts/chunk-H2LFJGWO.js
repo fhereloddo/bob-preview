@@ -1,0 +1,1 @@
+import{g as r}from"./chunk-HPQ5C4FM.js";r();function l(s,a,c){let t=e=>e.replace(/\D/g,"").replace(/^0/,"62"),n=t(a);if(n.length<6)return;let i=s.prepare("SELECT id, telepon FROM customers WHERE is_active=1").all().find(e=>e.id!==c&&t(String(e.telepon))===n);return i?{id:Number(i.id)}:void 0}export{l as a};

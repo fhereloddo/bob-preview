@@ -1,0 +1,1 @@
+import{c as n,i as o}from"./chunk-5HS4FSXX.js";import"./chunk-LP45SOHC.js";import{c as e}from"./chunk-S4W2LV5T.js";import"./chunk-KGWVDORB.js";import{g as t}from"./chunk-HPQ5C4FM.js";t();async function u(){let r=await n();return r?e.json({user:r,can_read_capital:o(r)}):e.json({error:"Belum login."},{status:401})}export{u as GET};

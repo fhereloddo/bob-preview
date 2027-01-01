@@ -1,0 +1,1 @@
+"use client";import{a as p,b as f}from"./chunk-KGWVDORB.js";import{b as e,f as a,g as t}from"./chunk-HPQ5C4FM.js";t();var n=e(p()),o=e(f());function r(){return(0,n.useEffect)(()=>{a.replace("/stok")},[]),(0,o.jsx)("p",{children:"Membuka data kendaraan\u2026"})}export{r as default};

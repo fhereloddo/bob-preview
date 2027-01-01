@@ -1,0 +1,1 @@
+import{g as t}from"./chunk-5HS4FSXX.js";import"./chunk-LP45SOHC.js";import"./chunk-S4W2LV5T.js";import"./chunk-KGWVDORB.js";import{g as o}from"./chunk-HPQ5C4FM.js";o();function i(e){return t(e)}export{i as POST};

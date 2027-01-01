@@ -1,0 +1,8 @@
+import{g as _}from"./chunk-HPQ5C4FM.js";_();var c={OVERHAUL:90,MESIN:30,KAKI:30,REM:30,AC:30,LISTRIK:14,RINGAN:7};function k(n,e){if(e)return{hari:0,cakupan:"Tanpa Garansi Baru (Klaim Garansi WO Asal)",rincian:[],sumber:"klaim_lanjutan"};let i=new Map;for(let a of n){if(a.status_persetujuan!=="disetujui"||a.status_kerja!=="selesai")continue;let t=c[a.kategori_kode]??14,o=a.garansi_hari_default!==null&&a.garansi_hari_default!==void 0?Math.max(0,Math.round(Number(a.garansi_hari_default))):t,u=i.get(a.kategori_kode);(!u||o>u.hari)&&i.set(a.kategori_kode,{kode:a.kategori_kode,nama:a.kategori_nama,hari:o})}let r=Array.from(i.values()).sort((a,t)=>t.hari-a.hari||a.kode.localeCompare(t.kode));if(r.length===0)return{hari:0,cakupan:"Tanpa Garansi",rincian:[],sumber:"tanpa_item_selesai"};let s=Math.max(...r.map(a=>a.hari));if(s===0)return{hari:0,cakupan:"Tanpa Garansi",rincian:r,sumber:"otomatis_kategori"};let m=r.map(a=>`${a.nama} (${a.hari>0?`${a.hari} hr`:"tanpa garansi"})`).join(", ");return{hari:s,cakupan:m,rincian:r,sumber:"otomatis_kategori"}}function d(n,e){let i=n.prepare("SELECT wo_garansi_asal_id FROM work_orders WHERE id = ?").get(e);if(!i)return{hari:0,cakupan:"Tanpa Garansi",rincian:[],sumber:"tanpa_item_selesai"};let r=n.prepare(`SELECT sc.kode AS kategori_kode,
+              sc.nama AS kategori_nama,
+              sc.garansi_hari_default,
+              woi.status_persetujuan,
+              woi.status_kerja
+       FROM work_order_items woi
+       JOIN service_categories sc ON sc.id = woi.service_category_id
+       WHERE woi.work_order_id = ?`).all(e);return k(r,i.wo_garansi_asal_id!==null)}export{d as a};
